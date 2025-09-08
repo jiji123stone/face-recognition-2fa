@@ -1,0 +1,8 @@
+
+{
+  "title": "Application de Sécurité 2FA avec Reconnaissance Faciale",
+  "description": "Système de connexion sécurisé combinant la reconnaissance faciale en temps réel et la vérification par code OTP envoyé par email. L’application utilise Flask, OpenCV et face_recognition pour l’authentification, et Flask-Mail pour l’envoi des codes de validation.",
+  "technologies": ["Flask", "OpenCV", "face_recognition", "Flask-Mail", "Python"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/42tw7x8YM8A",
+  "liveUrl": "http://127.0.0.1:5000"
+}
